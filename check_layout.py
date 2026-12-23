@@ -1,5 +1,4 @@
-limit = 10
-
+limit = 12
 while True:
     user_input = input("请输入右边界坐标（整数，输入 q 退出）：")
 
